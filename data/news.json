@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:21:32.303991+00:00",
+  "generated_at": "2026-12-10T21:55:34.745223+00:00",
   "items": [
     {
       "id": "c7c4198fff99ffc953e63da5d59acc13",
@@ -146,6 +146,123 @@
       "ai_summary": "Deploying a Content Delivery Network (CDN) to distribute your site's assets across fast, globally\n  distributed edge servers closer to users can be a major upgrade for any growing site: it lowers\n  visitor latency and shields your origin server (the backend source of truth holding your original\n  content) from heavy traffic."
     },
     {
+      "id": "7822bbc18b12ec4ce6c142ee320bd7d7",
+      "title": "November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites via @sejournal, @marie_haynes",
+      "url": "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/",
+      "source": "Search Engine Journal",
+      "published": "Wed, 09 Dec 2026 20:00:30 +0000",
+      "summary": "Could a competitor swap their logo onto your page without anyone noticing? After the November core update, that's the content losing traffic. \n The post  November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites  appeared first on  Search Engine Journal .",
+      "ai_summary": "Could a competitor swap their logo onto your page without anyone noticing? After the November core update, that's the content losing traffic. \n The post  November Core Update Hit Scaled And Commodity Content – Patterns From 30+ Sites  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "b219f9e88d0fb974e436b98842fb5025",
+      "title": "Why Does AI Recommend Different Brands In Different Languages?",
+      "url": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
+      "source": "Search Engine Journal",
+      "published": "Wed, 09 Dec 2026 18:00:56 +0000",
+      "summary": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently. \n The post  Why Does AI Recommend Different Brands In Different Languages?  appeared first on  Search Engine Journal .",
+      "ai_summary": "Follow-up tests in five languages show Claude weighs criteria like price differently depending on the language, which changes the brands it recommends and how confidently. \n The post  Why Does AI Recommend Different Brands In Different Languages?  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "c8abaf72a4c5d0719b6bad4c1f8edc10",
+      "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI via @sejournal, @billhunt",
+      "url": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+      "source": "Search Engine Journal",
+      "published": "Wed, 09 Dec 2026 15:00:40 +0000",
+      "summary": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers. \n The post  The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI  appeared first on  Search Engine Journal .",
+      "ai_summary": "Decide which bots to block, limit, or welcome so you can control crawl costs and keep your content visible in AI answers. \n The post  The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "47aaa404967e6619878fb66207e5bd62",
+      "title": "30 AI Prompt Ideas & Examples For PPC (Updated November 2026) via @sejournal, @theshelleywalsh",
+      "url": "https://www.searchenginejournal.com/30-ai-prompt-ideas-examples-for-ppc-updated-november-2026/595065/",
+      "source": "Search Engine Journal",
+      "published": "Wed, 09 Dec 2026 13:00:28 +0000",
+      "summary": "Explore 30 PPC prompts, including practical checks for recent bidding changes, AI Max traffic, generated ads, landing pages, and lead quality. \n The post  30 AI Prompt Ideas & Examples For PPC (Updated November 2026)  appeared first on  Search Engine Journal .",
+      "ai_summary": "Explore 30 PPC prompts, including practical checks for recent bidding changes, AI Max traffic, generated ads, landing pages, and lead quality. \n The post  30 AI Prompt Ideas & Examples For PPC (Updated November 2026)  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "d83205bf9575a63be327ce7943b979d9",
+      "title": "Google Published New Research On Blocking GEO AI SEO Spam via @sejournal, @martinibuster",
+      "url": "https://www.searchenginejournal.com/google-search-inject/600766/",
+      "source": "Search Engine Journal",
+      "published": "Wed, 09 Dec 2026 12:33:15 +0000",
+      "summary": "Google's SearchInject research identifies a way to detect and exclude content intended to manipulate AI Search. \n The post  Google Published New Research On Blocking GEO AI SEO Spam  appeared first on  Search Engine Journal .",
+      "ai_summary": "Google's SearchInject research identifies a way to detect and exclude content intended to manipulate AI Search. \n The post  Google Published New Research On Blocking GEO AI SEO Spam  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "d318a901469a8f58fad3de849b22dba1",
+      "title": "What is keyword intent? How to identify and use it",
+      "url": "https://www.semrush.com/blog/keyword-intent/",
+      "source": "Semrush blog",
+      "published": "Wed, 09 Dec 2026 10:48:00 +0000",
+      "summary": "Learn what keyword search intent is, how to identify it from the full SERP and AI prompts, and how to turn intent data into content decisions.",
+      "ai_summary": "Learn what keyword search intent is, how to identify it from the full SERP and AI prompts, and how to turn intent data into content decisions."
+    },
+    {
+      "id": "07ae05e3364d2244016fce095743185c",
+      "title": "Daily Search Forum Recap: December 9, 2026",
+      "url": "https://www.seroundtable.com/recap-12-09-2026-42725.html",
+      "source": "Search Engine Roundtable",
+      "published": "Wed, 09 Dec 2026 10:00:00 -0500",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "ai_summary": "Here is a recap of what happened in the search forums today..."
+    },
+    {
+      "id": "1794666723343a2552d43817d85e8224",
+      "title": "Google Adds API For Search Console AI Performance Data & Platform Properties",
+      "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+      "source": "Search Engine Roundtable",
+      "published": "Wed, 09 Dec 2026 09:05:00 -0500",
+      "summary": "Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, \"Today, we're bringing generative AI performance data and platform properties to the Search Console API.\"",
+      "ai_summary": "Google announced it has now given us API access to both the AI performance data and platform properties within Google Search Console. Google wrote, \"Today, we're bringing generative AI performance data and platform properties to the Search Console API.\""
+    },
+    {
+      "id": "1a29340300edefcd32f9bf3a57e92fdb",
+      "title": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
+      "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+      "source": "Search Engine Roundtable",
+      "published": "Wed, 09 Dec 2026 07:51:00 -0500",
+      "summary": "OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account.\"",
+      "ai_summary": "OpenAI updated its help documentation to note that the ChatGPT hero ad unit is not fully rolled out yet. OpenAI wrote, \"Hero image ads (16:9) are still rolling out in Ads Manager and may not yet be available for your account.\""
+    },
+    {
+      "id": "918b8828252910ce4eeabeea650b4a55",
+      "title": "Google December 2026 Spam Update Has Finished Rolling Out",
+      "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+      "source": "Search Engine Roundtable",
+      "published": "Wed, 09 Dec 2026 07:45:00 -0500",
+      "summary": "The Google December 2026 spam update is now done rolling out. It started on Tuesday, December 8, 2026 at around 3:00 am ET and completed on December 9, 2026 at 7:43 am ET. This update took only one day to roll out and I suspect we will see the December 2026 core update will start soon.",
+      "ai_summary": "The Google December 2026 spam update is now done rolling out. It started on Tuesday, December 8, 2026 at around 3:00 am ET and completed on December 9, 2026 at 7:43 am ET. This update took only one day to roll out and I suspect we will see the December 2026 core update will start soon."
+    },
+    {
+      "id": "8c42b8a96c31f55523691f21cf6694b9",
+      "title": "Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link",
+      "url": "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
+      "source": "Search Engine Roundtable",
+      "published": "Wed, 09 Dec 2026 07:41:00 -0500",
+      "summary": "Google AI Mode appears to have a bug with article/citation cards for some title elements that have a hyphen in the name.  The article headline/title gets cut off after before the hyphen, so you don't see the full article title/headline. I can replicate this bug with some examples, but in other examples, it seems to work fine.",
+      "ai_summary": "Google AI Mode appears to have a bug with article/citation cards for some title elements that have a hyphen in the name.  The article headline/title gets cut off after before the hyphen, so you don't see the full article title/headline. I can replicate this bug with some examples, but in other examples, it seems to work fine."
+    },
+    {
+      "id": "66c3c95e31f18c8ad1e297ce52a3a65e",
+      "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+      "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+      "source": "Search Engine Journal",
+      "published": "Wed, 09 Dec 2026 06:00:43 +0000",
+      "summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. \n The post  AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes  appeared first on  Search Engine Journal .",
+      "ai_summary": "Which AI visibility gap should you fix first? See how to rank missing mentions, uncited pages, and technical issues, then check whether the fixes helped. \n The post  AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "f4822b1ce105fd8787bdc612728ba69e",
+      "title": "Generative AI performance data and platform properties in the Search Console API",
+      "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "source": "Google Search Central Blog",
+      "published": "Wed, 09 Dec 2026 00:00:00 +0000",
+      "summary": "Today, we're bringing generative AI performance data and platform properties to the\n  Search Console API. Following\n  last week's Search Console reporting updates,\n  this release brings two of the most requested capabilities from the Search ecosystem into the API\n  so developers, SEOs, and creators can work with this data programmatically.",
+      "ai_summary": "Today, we're bringing generative AI performance data and platform properties to the\n  Search Console API. Following\n  last week's Search Console reporting updates,\n  this release brings two of the most requested capabilities from the Search ecosystem into the API\n  so developers, SEOs, and creators can work with this data programmatically."
+    },
+    {
       "id": "bc598c86ad7397eecf88561a84fb2363",
       "title": "Winning the Page Speed Race: How to Turn Your Clunker of a Website Into a Race Car",
       "url": "https://feedpress.me/link/9375/14737629/winning-page-speed",
@@ -196,17 +313,8 @@
       "url": "https://ahrefs.com/blog/how-google-gets-information/",
       "source": "SEO Blog by Ahrefs",
       "published": "Tue, 24 Nov 2026 14:28:11 +0000",
-      "summary": "That’s true, but it’s only part of the answer. Google search gets its information in seven main ways: Below, I’ll show you how each one works, with proof, and what you can do (if anything) to influence it. Back in … Read more ›",
-      "ai_summary": "That’s true, but it’s only part of the answer. Google search gets its information in seven main ways: Below, I’ll show you how each one works, with proof, and what you can do (if anything) to influence it. Back in … Read more ›"
-    },
-    {
-      "id": "8045eb3d6561a259d54e80176ba84db1",
-      "title": "AI citation decay: how to tell when a drop needs action",
-      "url": "https://www.semrush.com/blog/ai-citation-decay/",
-      "source": "Semrush blog",
-      "published": "Tue, 24 Nov 2026 12:14:00 +0000",
-      "summary": "Learn how to tell AI citation decay from normal variation, investigate lost citations, and decide whether your content needs an update.",
-      "ai_summary": "Learn how to tell AI citation decay from normal variation, investigate lost citations, and decide whether your content needs an update."
+      "summary": "That’s true, but it’s only part of the answer. Google search gets its information in seven main ways: It crawls web pages It ingests public knowledge bases like Wikipedia and Wikidata It licenses data from partners Businesses submit information to … Read more ›",
+      "ai_summary": "That’s true, but it’s only part of the answer. Google search gets its information in seven main ways: It crawls web pages It ingests public knowledge bases like Wikipedia and Wikidata It licenses data from partners Businesses submit information to … Read more ›"
     },
     {
       "id": "8a073e065f7346b61ba7f2efedb0aa98",
@@ -263,15 +371,6 @@
       "ai_summary": "There have been a number of reports recently of sites struggling to be properly indexed following a site migration. I have consulted with a few sites on this issue and have developed a theory. Please know that this theory is not something I can prove at this point. I am writing this blog post to […] \n The post  It’s possible your migration issues may be due to site quality  appeared first on  Marie Haynes ."
     },
     {
-      "id": "17276c066c9a97c41159ff408e4332cc",
-      "title": "Where Does ChatGPT Get Its Information? 4 Sources, Explained",
-      "url": "https://ahrefs.com/blog/where-does-chatgpt-get-its-information/",
-      "source": "SEO Blog by Ahrefs",
-      "published": "Tue, 10 Nov 2026 16:22:07 +0000",
-      "summary": "ChatGPT gets its information from training data, live web searches, licensed publisher content, and your own context. Here's how each one works. Read more ›",
-      "ai_summary": "ChatGPT gets its information from training data, live web searches, licensed publisher content, and your own context. Here's how each one works. Read more ›"
-    },
-    {
       "id": "e783e437e1513dd1c000d5e99f0b17c3",
       "title": "New Research: Traffic to the Open Web Has Fallen 12% in 5 years; Visits/web User Are Down 30%",
       "url": "https://sparktoro.com/blog/new-research-traffic-to-the-open-web-has-fallen-24-in-5-years/",
@@ -279,6 +378,78 @@
       "published": "Tue, 10 Nov 2026 07:56:43 +0000",
       "summary": "Today, with the help of Similarweb‘s excellent research team, we’re publishing some new data analyzing where and how much traffic to the open web has evolved from 2021 to 2026. This quest started on a theory I had that the top few websites, dominated by the Big Tech players, was hoarding more of the web’s traffic, while fewer visits were…",
       "ai_summary": "Today, with the help of Similarweb‘s excellent research team, we’re publishing some new data analyzing where and how much traffic to the open web has evolved from 2021 to 2026. This quest started on a theory I had that the top few websites, dominated by the Big Tech players, was hoarding more of the web’s traffic, while fewer visits were…"
+    },
+    {
+      "id": "6893a0f4ac23d401b425bccb4cfbe40b",
+      "title": "Google Tests Ads For Early Research Questions In Search via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+      "source": "Search Engine Journal",
+      "published": "Tue, 08 Dec 2026 23:05:08 +0000",
+      "summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time. \n The post  Google Tests Ads For Early Research Questions In Search  appeared first on  Search Engine Journal .",
+      "ai_summary": "Google says it's piloting ads for early research questions and that rebuilding ads for AI search will take time. \n The post  Google Tests Ads For Early Research Questions In Search  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "01b4115d4be1dd10dea5ef58bc8181b7",
+      "title": "5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One via @sejournal, @chrisgreenseo",
+      "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+      "source": "Search Engine Journal",
+      "published": "Tue, 08 Dec 2026 20:00:27 +0000",
+      "summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. \n The post  5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One  appeared first on  Search Engine Journal .",
+      "ai_summary": "Five AI search predictions for 2026, checked against what happened. Fewer clicks was the easy call. Attribution, bots, and feeds proved harder. \n The post  5 AI Search Predictions For 2026 Revisited – Fewer Clicks Was The Easy One  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "99ca0fcc959eeeac945b0e58b2dfb263",
+      "title": "How to Get Cited by ChatGPT (Based on Our Data)",
+      "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+      "source": "SEO Blog by Ahrefs",
+      "published": "Tue, 08 Dec 2026 19:30:55 +0000",
+      "summary": "But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: how often you’re cited, … Read more ›",
+      "ai_summary": "But getting cited can feel like a bit of a lottery, because ChatGPT is a black box. Even OpenAI’s Business Hub, the closest thing ChatGPT has to Search Console, only shows totals for your whole site: how often you’re cited, … Read more ›"
+    },
+    {
+      "id": "0fc50929b260e1ca5aedc24151cecacf",
+      "title": "Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA",
+      "url": "https://www.searchenginejournal.com/the-lead-gen-smart-bidding-spectrum-how-to-balance-data-density-and-lead-quality/599337/",
+      "source": "Search Engine Journal",
+      "published": "Tue, 08 Dec 2026 18:00:40 +0000",
+      "summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. \n The post  Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA  appeared first on  Search Engine Journal .",
+      "ai_summary": "Use conversion volume and lag to decide when to switch to Target CPA in Google Ads and which lead stages should guide bidding. \n The post  Smart Bidding For Lead Gen – 3 Steps From Maximize Conversions To Target CPA  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "17a7a527d0f447f6d725621df99e1612",
+      "title": "Google’s Nano Banana 3 Is Built To Edit One Object At A Time via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/",
+      "source": "Search Engine Journal",
+      "published": "Tue, 08 Dec 2026 17:00:22 +0000",
+      "summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. \n The post  Google’s Nano Banana 3 Is Built To Edit One Object At A Time  appeared first on  Search Engine Journal .",
+      "ai_summary": "Google says Nano Banana 3 can edit one object or line of text at a time. It's rolling out across products, including Google Ads. \n The post  Google’s Nano Banana 3 Is Built To Edit One Object At A Time  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "24823edd1df33f720df190a032016a8a",
+      "title": "ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility via @sejournal, @krystal_taing",
+      "url": "https://www.searchenginejournal.com/chatgpt-business-hub-gives-smbs-more-control-but-claiming-doesnt-guarantee-visibility/598193/",
+      "source": "Search Engine Journal",
+      "published": "Tue, 08 Dec 2026 15:00:46 +0000",
+      "summary": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them. \n The post  ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility  appeared first on  Search Engine Journal .",
+      "ai_summary": "Small businesses can claim their ChatGPT profiles to manage key details and keep investing in the listings and content that help customers find them. \n The post  ChatGPT Business Hub Gives SMBs More Control, But Claiming Doesn’t Guarantee Visibility  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "3eb7338e9d687c75cda5319f3ed2a185",
+      "title": "Observations from the November 2026 Core Update",
+      "url": "https://www.mariehaynes.com/november-2026-core-update/",
+      "source": "Marie Haynes",
+      "published": "Tue, 08 Dec 2026 13:32:44 +0000",
+      "summary": "After reviewing over 30 sites impacted by Google's November 2026 Core Update (Nov 10-24), here are the patterns I saw across winners and losers, tips for analyzing your data around Gemini 4 Hydrogen and Thanksgiving seasonality, and what to focus on next. \n The post  Observations from the November 2026 Core Update  appeared first on  Marie Haynes .",
+      "ai_summary": "After reviewing over 30 sites impacted by Google's November 2026 Core Update (Nov 10-24), here are the patterns I saw across winners and losers, tips for analyzing your data around Gemini 4 Hydrogen and Thanksgiving seasonality, and what to focus on next. \n The post  Observations from the November 2026 Core Update  appeared first on  Marie Haynes ."
+    },
+    {
+      "id": "8397882d0c70cfd5f06d59675990c59a",
+      "title": "How to track changes in search demand with Semrush MCP",
+      "url": "https://www.semrush.com/blog/track-changes-in-search-demand/",
+      "source": "Semrush blog",
+      "published": "Tue, 08 Dec 2026 10:13:00 +0000",
+      "summary": "Track changes in search demand with eight Semrush MCP prompts that turn rising and falling topics into a week-by-week publishing plan.",
+      "ai_summary": "Track changes in search demand with eight Semrush MCP prompts that turn rising and falling topics into a week-by-week publishing plan."
     },
     {
       "id": "b1dde87c5ceff5a9f11e00e27d2386a8",
@@ -306,15 +477,6 @@
       "published": "Tue, 03 Nov 2026 17:53:02 +0000",
       "summary": "This morning, I saw Barry Schwartz's post on X (and his write-up on Search Engine Roundtable) sharing a screenshot from Joy Hawkins. Joy noticed that several sites were seeing sudden, massive vertical spikes in Google Search Console clicks while impressions stayed flat, and Barry asked a great follow-up question: \"Anyone else seeing this? If so, […] \n The post  Massive Click Spikes in Google Search Console (Early November 2026): What Is Going On and How to Filter Your Reports  appeared first on  Marie Haynes .",
       "ai_summary": "This morning, I saw Barry Schwartz's post on X (and his write-up on Search Engine Roundtable) sharing a screenshot from Joy Hawkins. Joy noticed that several sites were seeing sudden, massive vertical spikes in Google Search Console clicks while impressions stayed flat, and Barry asked a great follow-up question: \"Anyone else seeing this? If so, […] \n The post  Massive Click Spikes in Google Search Console (Early November 2026): What Is Going On and How to Filter Your Reports  appeared first on  Marie Haynes ."
-    },
-    {
-      "id": "c6ceaf5a04bf717eabdc47ce1a827579",
-      "title": "Every OpenAI Publisher Partnership, and How Often ChatGPT Cites Them",
-      "url": "https://ahrefs.com/blog/openai-publisher-partnerships/",
-      "source": "SEO Blog by Ahrefs",
-      "published": "Tue, 03 Nov 2026 17:03:55 +0000",
-      "summary": "Each deal works roughly the same way: the publisher licenses its content to OpenAI, and ChatGPT shows summaries of that content with attribution and a link back to the source. That makes these publishers some of the most visible sites … Read more ›",
-      "ai_summary": "Each deal works roughly the same way: the publisher licenses its content to OpenAI, and ChatGPT shows summaries of that content with attribution and a link back to the source. That makes these publishers some of the most visible sites … Read more ›"
     },
     {
       "id": "dead8e30c9e8fd87e7af87ba776fa872",
@@ -443,22 +605,193 @@
       "ai_summary": "Let's take an in-depth look at Moz.com title tags that were re-written by Google, including three case studies where we managed to fix bad rewrites."
     },
     {
-      "id": "7343d3099119351b4862d43200f41ab9",
-      "title": "Your AI Shopping Assistant Chooses From What The Store Hands It via @sejournal, @slobodanmanic",
-      "url": "https://www.searchenginejournal.com/your-ai-shopping-assistant-chooses-from-what-the-store-hands-it/599622/",
-      "source": "Search Engine Journal",
-      "published": "Thu, 03 Dec 2026 20:00:57 +0000",
-      "summary": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse. \n The post  Your AI Shopping Assistant Chooses From What The Store Hands It  appeared first on  Search Engine Journal .",
-      "ai_summary": "Advertisers pay Walmart for sales, and Walmart helps choose what customers see. It has not said that changes for Meta's Muse. \n The post  Your AI Shopping Assistant Chooses From What The Store Hands It  appeared first on  Search Engine Journal ."
+      "id": "1d87607c39f3e1f54ab111e6d88f7558",
+      "title": "5 ways to increase your website authority",
+      "url": "https://www.semrush.com/blog/how-to-build-website-authority/",
+      "source": "Semrush blog",
+      "published": "Thu, 10 Dec 2026 22:35:00 +0000",
+      "summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do.",
+      "ai_summary": "Increase authority + relevance through tactics like internal links and topic clusters. Here’s exactly what to do."
     },
     {
-      "id": "0d0b56a5cdfcd3fc99a8e06156abe114",
-      "title": "Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO via @sejournal, @HelenPollitt1",
-      "url": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
+      "id": "1917bf75dfbae106a4282d34d1153cdc",
+      "title": "11 Common Robots.txt Issues And How To Fix Them via @sejournal, @TaylorDanRW",
+      "url": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
       "source": "Search Engine Journal",
-      "published": "Thu, 03 Dec 2026 18:00:09 +0000",
-      "summary": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it \n The post  Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO  appeared first on  Search Engine Journal .",
-      "ai_summary": "Learn why Google keeps choosing a different canonical from the one you’ve specified and when you should stop trying to force it \n The post  Why Google Keeps Choosing A Different Canonical & When To Let It – Ask An SEO  appeared first on  Search Engine Journal ."
+      "published": "Thu, 10 Dec 2026 20:00:09 +0000",
+      "summary": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search. \n The post  11 Common Robots.txt Issues And How To Fix Them  appeared first on  Search Engine Journal .",
+      "ai_summary": "The right robots.txt rules keep your pages crawlable by Googlebot and let you block AI training bots while staying visible in AI search. \n The post  11 Common Robots.txt Issues And How To Fix Them  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "bde99dd09b4f5533a6493ee815a48e9e",
+      "title": "Google Lets Gemini In Chrome Apply Saved Skills On Its Own via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-gemini-chrome-apply-saved-skills/600939/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 18:00:19 +0000",
+      "summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. \n The post  Google Lets Gemini In Chrome Apply Saved Skills On Its Own  appeared first on  Search Engine Journal .",
+      "ai_summary": "Google is rolling out skills updates in Gemini in Chrome that add reference files, chat-built skills and automatic use when a skill fits the task. \n The post  Google Lets Gemini In Chrome Apply Saved Skills On Its Own  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "ed3aebe7f196959dafd025e4a26167eb",
+      "title": "How Do You Make Value-Based Bidding Work For Lead Gen? via @sejournal, @navahf",
+      "url": "https://www.searchenginejournal.com/ask-a-ppc-how-do-you-make-value-based-bidding-work-for-lead-gen/599397/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 17:00:42 +0000",
+      "summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report. \n The post  How Do You Make Value-Based Bidding Work For Lead Gen?  appeared first on  Search Engine Journal .",
+      "ai_summary": "Lead gen advertisers can use value-based bidding to prioritize qualified leads even when they have no immediate sales revenue to report. \n The post  How Do You Make Value-Based Bidding Work For Lead Gen?  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "b5ce857c807dbbf0c5d472ef64998827",
+      "title": "The Top GEO Tactics From 2024 Stopped Working – Keyword Stuffing Now Beats Them via @sejournal, @DuaneForrester",
+      "url": "https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 16:00:20 +0000",
+      "summary": "Any citation lift you were promised was measured on someone else's model. New research shows style tactics fade between model generations while mechanical fixes hold. \n The post  The Top GEO Tactics From 2024 Stopped Working – Keyword Stuffing Now Beats Them  appeared first on  Search Engine Journal .",
+      "ai_summary": "Any citation lift you were promised was measured on someone else's model. New research shows style tactics fade between model generations while mechanical fixes hold. \n The post  The Top GEO Tactics From 2024 Stopped Working – Keyword Stuffing Now Beats Them  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "2b5c7b970e73e5b460605e6b87478717",
+      "title": "Cloudflare Will Extend Page Data Sharing For AI To Every Site via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 16:00:01 +0000",
+      "summary": "Cloudflare will share customers' page data with participating search and AI services by default. Here's what's shared, what isn't and how to turn it off. \n The post  Cloudflare Will Extend Page Data Sharing For AI To Every Site  appeared first on  Search Engine Journal .",
+      "ai_summary": "Cloudflare will share customers' page data with participating search and AI services by default. Here's what's shared, what isn't and how to turn it off. \n The post  Cloudflare Will Extend Page Data Sharing For AI To Every Site  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "a36ff982e04c5c3187ef5acce5f40a9f",
+      "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+      "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 15:10:00 -0500",
+      "summary": "Google announced that the Search Console Generative AI metrics in the performance reports are now available within Google Analytics.  \"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics,\" Google wrote.",
+      "ai_summary": "Google announced that the Search Console Generative AI metrics in the performance reports are now available within Google Analytics.  \"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics,\" Google wrote."
+    },
+    {
+      "id": "18f4cd0da53d784f862eff10925f5ac6",
+      "title": "70% Of U.S. Adults Get News From Search At Least Sometimes: Pew via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/70-of-u-s-adults-get-news-from-search-at-least-sometimes-pew/601026/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 14:55:00 +0000",
+      "summary": "Many Americans say they use search to follow up on news stories, and that links bring them news more often than AI summaries. \n The post  70% Of U.S. Adults Get News From Search At Least Sometimes: Pew  appeared first on  Search Engine Journal .",
+      "ai_summary": "Many Americans say they use search to follow up on news stories, and that links bring them news more often than AI summaries. \n The post  70% Of U.S. Adults Get News From Search At Least Sometimes: Pew  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "cd7be8e0a0bc0e95ddaf444bf0668d20",
+      "title": "12 Best WordPress Speed Optimization Plugins Tested via @sejournal, @vahandev",
+      "url": "https://www.searchenginejournal.com/12-best-wordpress-speed-optimization-plugins/600156/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 14:30:50 +0000",
+      "summary": "We tested 12 WordPress plugins on a product catalog to see how they handle caching, images, database queries, scripts, and fonts, and where each fits. \n The post  12 Best WordPress Speed Optimization Plugins Tested  appeared first on  Search Engine Journal .",
+      "ai_summary": "We tested 12 WordPress plugins on a product catalog to see how they handle caching, images, database queries, scripts, and fonts, and where each fits. \n The post  12 Best WordPress Speed Optimization Plugins Tested  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "46ed0516953acc3b570812417f842041",
+      "title": "Multilingual SEO: 3 Steps to Improve International AI Search Visibility",
+      "url": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 13:41:41 +0000",
+      "summary": "In Weglot’s study, sites covering a topic in both English and Spanish were cited nearly twice as often. Here’s how to spot gaps. \n The post  Multilingual SEO: 3 Steps to Improve International AI Search Visibility  appeared first on  Search Engine Journal .",
+      "ai_summary": "In Weglot’s study, sites covering a topic in both English and Spanish were cited nearly twice as often. Here’s how to spot gaps. \n The post  Multilingual SEO: 3 Steps to Improve International AI Search Visibility  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "7de624c774b6e183e4b243c2122797ee",
+      "title": "Google Year In Search 2026 – The Top US & Global Trending Searches via @sejournal, @MattGSouthern",
+      "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+      "source": "Search Engine Journal",
+      "published": "Thu, 10 Dec 2026 13:00:02 +0000",
+      "summary": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. \n The post  Google Year In Search 2026 – The Top US & Global Trending Searches  appeared first on  Search Engine Journal .",
+      "ai_summary": "Google's Year in Search came with year-end figures showing searches getting longer and more personal. Here's what Google reported and what the lists measure. \n The post  Google Year In Search 2026 – The Top US & Global Trending Searches  appeared first on  Search Engine Journal ."
+    },
+    {
+      "id": "64ed67747a12dfe20a434a0ad35c7032",
+      "title": "Google Ads API Version 26.3 Now Out Available",
+      "url": "https://www.seroundtable.com/google-ads-api-version-262-42739.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 12:16:00 -0500",
+      "summary": "Google Ads has just released a minor update to its Google Ads API - version 26.3. This update includes changes to Multi-party approval documentation, the Multi-party approval documentation update, Lift measurement statistical outcome metrics, the Partner Match user list view report, and expanded metric and segment compatibility for hotel booking itinerary and vertical ads segments.",
+      "ai_summary": "Google Ads has just released a minor update to its Google Ads API - version 26.3. This update includes changes to Multi-party approval documentation, the Multi-party approval documentation update, Lift measurement statistical outcome metrics, the Partner Match user list view report, and expanded metric and segment compatibility for hotel booking itinerary and vertical ads segments."
+    },
+    {
+      "id": "4c1d66a22fa53445b2a25470f79b0a02",
+      "title": "Google Search Quality Raters Guidelines Updated After Almost 15 Months",
+      "url": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 12:00:00 -0500",
+      "summary": "Google has updated the Search Quality Raters guidelines PDF document, the first update in almost 15 months. Google told me the update is a \"minor update\" that adds seven new pages to the document. \"This is a minor update to our rater guidelines providing clarifications on query interpretations and additional guidance for multipart queries,\" Google said. Google added, \"This update makes no change to our rating guidance.\"",
+      "ai_summary": "Google has updated the Search Quality Raters guidelines PDF document, the first update in almost 15 months. Google told me the update is a \"minor update\" that adds seven new pages to the document. \"This is a minor update to our rater guidelines providing clarifications on query interpretations and additional guidance for multipart queries,\" Google said. Google added, \"This update makes no change to our rating guidance.\""
+    },
+    {
+      "id": "a8c2f2b8edaf37bd51d86210d74155a8",
+      "title": "Everything Old in SEO Is New Again",
+      "url": "https://ahrefs.com/blog/everything-old-in-seo-is-new-again/",
+      "source": "SEO Blog by Ahrefs",
+      "published": "Thu, 10 Dec 2026 11:02:55 +0000",
+      "summary": "Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of … Read more ›",
+      "ai_summary": "Authority scoring had a formal precedent by 1953. Content chunking entered cognitive psychology in 1956. And by the 1960s, citation indexes were tracking which papers other researchers kept referencing. That’s the academic predecessor to backlinks and brand mentions. None of … Read more ›"
+    },
+    {
+      "id": "b43ea21804ed3e83042f8042ad379167",
+      "title": "Daily Search Forum Recap: December 10, 2026",
+      "url": "https://www.seroundtable.com/recap-12-10-2026-42732.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 10:00:00 -0500",
+      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web.\n\nYes...",
+      "ai_summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web.\n\nYes..."
+    },
+    {
+      "id": "000c07ce394473dfb63eb9cca59309c3",
+      "title": "Google Ads Fixed Ongoing Call Forwarding Bug Impacting Reporting",
+      "url": "https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 07:51:00 -0500",
+      "summary": "Google Ads has fixed an ongoing bug with its Google forwarding numbers (GFNs) that was a global issue with the advertising platform for several months.  This bug prevented these calls from appearing in Google Ads call reporting, and conversions from these calls were not reported or used in the ad ranking algorithm.",
+      "ai_summary": "Google Ads has fixed an ongoing bug with its Google forwarding numbers (GFNs) that was a global issue with the advertising platform for several months.  This bug prevented these calls from appearing in Google Ads call reporting, and conversions from these calls were not reported or used in the ad ranking algorithm."
+    },
+    {
+      "id": "c4e793288d5b626982e8bdfec8a86a05",
+      "title": "Google AI Mode Tests URLs On Sponsored Results",
+      "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 07:41:00 -0500",
+      "summary": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode.  I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode.",
+      "ai_summary": "Google is testing showing URLs in the sponsored results ad snippets within AI Mode.  I was able to see the same sponsored ad with and without a URL under the title link or headline of the sponsored result in Google AI Mode."
+    },
+    {
+      "id": "f02c3dd8e68882c76e1e8b421aa05bf4",
+      "title": "Bots Impacting Google Search Console Performance Reports",
+      "url": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 07:31:00 -0500",
+      "summary": "As many of you know, we have been reporting weird spikes in the performance reports within Google Search Console over the past couple of months and we suspected it was bot traffic. Well, the folks over at Morningscore released some data showing that bot traffic started to be counted more in Search Console around October 31, 2026.",
+      "ai_summary": "As many of you know, we have been reporting weird spikes in the performance reports within Google Search Console over the past couple of months and we suspected it was bot traffic. Well, the folks over at Morningscore released some data showing that bot traffic started to be counted more in Search Console around October 31, 2026."
+    },
+    {
+      "id": "32f51f0809ba9b4f607e595393ebb97d",
+      "title": "Google Search Stock Charts Links To AI Generated Financial Research",
+      "url": "https://www.seroundtable.com/google-search-stock-charts-ai-financials-42731.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 07:23:00 -0500",
+      "summary": "Google Search is testing adding links from the stock charts to Google Finance's AI-generated research assistant.  Google added a pill-like query expansion link at the top of the stock chart; when you click it, it takes you to an AI-generated page within Google Finance.",
+      "ai_summary": "Google Search is testing adding links from the stock charts to Google Finance's AI-generated research assistant.  Google added a pill-like query expansion link at the top of the stock chart; when you click it, it takes you to an AI-generated page within Google Finance."
+    },
+    {
+      "id": "1c4d328f13d96321f1dc43d707bca0db",
+      "title": "Google Ads With You Visit Often Label",
+      "url": "https://www.seroundtable.com/google-ads-you-visit-often-label-42713.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 07:21:00 -0500",
+      "summary": "Google can show the \"You visit often\" label on its sponsored ads within Google Search. We've documented this many times on organic/free listings, but it can also show on paid listings.",
+      "ai_summary": "Google can show the \"You visit often\" label on its sponsored ads within Google Search. We've documented this many times on organic/free listings, but it can also show on paid listings."
+    },
+    {
+      "id": "cf420649d0d059750274b1cba19a5df0",
+      "title": "Google Ads Asset Studio Now Supports Human Faces",
+      "url": "https://www.seroundtable.com/google-ads-asset-studio-human-faces-42729.html",
+      "source": "Search Engine Roundtable",
+      "published": "Thu, 10 Dec 2026 07:11:00 -0500",
+      "summary": "Asset Studio within Google Ads now supports human faces when it comes to using AI to generate videos based on pictures that include human faces. Google wrote in Asset Studio, \"Human faces are now supported: You can now generate videos using images that contain human faces.\"",
+      "ai_summary": "Asset Studio within Google Ads now supports human faces when it comes to using AI to generate videos based on pictures that include human faces. Google wrote in Asset Studio, \"Human faces are now supported: You can now generate videos using images that contain human faces.\""
     },
     {
       "id": "cc15685459560975c8df6cd1825cc58a",
@@ -497,33 +830,6 @@
       "ai_summary": "Google Search Console now shows clicks and CTR for AI Overviews and AI Mode. Here is what I uncovered by analyzing my own mariehaynes.com data with Antigravity and Marie's Brain, including why nearly 1 in 5 of my Google clicks now come from AI features. \n The post  Google’s Generative AI Click reports in GSC: What you can do with this information  appeared first on  Marie Haynes ."
     },
     {
-      "id": "85c49cd62abf7fc1ca89af91765a494b",
-      "title": "Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month via @sejournal, @brookeosmundson",
-      "url": "https://www.searchenginejournal.com/marvin-smart-bidding-can-learn-from-just-10-closed-deals-a-month/600389/",
-      "source": "Search Engine Journal",
-      "published": "Sun, 06 Dec 2026 21:33:11 +0000",
-      "summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. \n The post  Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month  appeared first on  Search Engine Journal .",
-      "ai_summary": "Google’s Ginny Marvin explains how low-volume Google Ads accounts can bid toward qualified leads and use closed deals as secondary conversions in Smart Bidding. \n The post  Marvin: Smart Bidding Can Learn From Just 10 Closed Deals A Month  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "acd2ed8e935b6f51abc15b5a0aba6bfc",
-      "title": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
-      "url": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
-      "source": "Search Engine Roundtable",
-      "published": "Sun, 06 Dec 2026 10:55:00 -0500",
-      "summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview.  Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides what Search Console features to release and also what SEOs should prioritize for 2027.",
-      "ai_summary": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview.  Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides what Search Console features to release and also what SEOs should prioritize for 2027."
-    },
-    {
-      "id": "37ce42f2e51c48e27c8c71c1c99397ad",
-      "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
-      "source": "Search Engine Journal",
-      "published": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. \n The post  Google Reveals AI Click Data & How It Picks Sources – SEO Pulse  appeared first on  Search Engine Journal .",
-      "ai_summary": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week. \n The post  Google Reveals AI Click Data & How It Picks Sources – SEO Pulse  appeared first on  Search Engine Journal ."
-    },
-    {
       "id": "df1d1abfa69e5d39e0c97468d902c31e",
       "title": "Reddit strategy for AI visibility: What's changed for 2027?",
       "url": "https://www.semrush.com/blog/reddit-strategy-for-ai-visibility/",
@@ -560,24 +866,6 @@
       "ai_summary": "The Ferris wheel is back! Once again this year, we’re donating one euro for every click that sets our Christmas Ferris wheel in motion. This time, the money goes to MakerSpace Bonn, and with your help, we want to raise €10,000. MakerSpace Bonn e.V. is based right here in Bonn […] \n Der Beitrag  Christmas at SISTRIX 2026: Give It a Spin, We’ll Give Back  erschien zuerst auf  SISTRIX ."
     },
     {
-      "id": "70b13b95a9accb2f708f03958f02fedb",
-      "title": "Measure SEO and AI visibility together by topic: New in Semrush",
-      "url": "https://www.semrush.com/blog/measure-seo-ai-visibility-by-topic/",
-      "source": "Semrush blog",
-      "published": "Mon, 23 Nov 2026 14:20:00 +0000",
-      "summary": "Keywords and prompts, measured together. See which topics you own across Google and AI answers, find your gaps, and benchmark competitors.",
-      "ai_summary": "Keywords and prompts, measured together. See which topics you own across Google and AI answers, find your gaps, and benchmark competitors."
-    },
-    {
-      "id": "ad9aaad69d420dfcddf8fa628d9d2e8b",
-      "title": "AI citations to social media & UGC grew 52% on Google's AI platforms, fell 44% on ChatGPT",
-      "url": "https://www.semrush.com/blog/ai-citations-social-media-ugc/",
-      "source": "Semrush blog",
-      "published": "Mon, 23 Nov 2026 13:42:00 +0000",
-      "summary": "Social media and UGC content appears to play a role in AI search, but the growth of that role isn’t the same on every AI platform.",
-      "ai_summary": "Social media and UGC content appears to play a role in AI search, but the growth of that role isn’t the same on every AI platform."
-    },
-    {
       "id": "4a7d0b1047940f232adfdfba7f7d34d7",
       "title": "8 AI Rank Tracking Tools to Try in 2027 (Cost per Prompt, Key Features)",
       "url": "https://ahrefs.com/blog/ai-rank-tracking/",
@@ -594,15 +882,6 @@
       "published": "Mon, 16 Nov 2026 00:00:00 +0000",
       "summary": "Over the past year, we introduced several updates to the Search Console Performance report to help\n  you better slice and understand your traffic, including the\n  branded queries filter,\n  web multimodal search reporting, and\n  multi-country and multi-device filtering.",
       "ai_summary": "Over the past year, we introduced several updates to the Search Console Performance report to help\n  you better slice and understand your traffic, including the\n  branded queries filter,\n  web multimodal search reporting, and\n  multi-country and multi-device filtering."
-    },
-    {
-      "id": "a86099f29f5d7537a033bba03789f6b7",
-      "title": "Search Central Live India 2026: Bengaluru, We're Coming (For Real This Time)",
-      "url": "https://developers.google.com/search/blog/2026/09/search-central-live-india-2026",
-      "source": "Google Search Central Blog",
-      "published": "Mon, 14 Sep 2026 00:00:00 +0000",
-      "summary": "Remember back in March when we\n  told our Indian community to \"sit tight\"\n  while we figured out the APAC event calendar? Hopefully, you didn't take that\n  too literally, because sitting tight for six months is probably not great for\n  your back. In any case, you can finally stand up and stretch:\n  Search Central Live is officially returning to India in 2026,\n  specifically to Bengaluru!",
-      "ai_summary": "Remember back in March when we\n  told our Indian community to \"sit tight\"\n  while we figured out the APAC event calendar? Hopefully, you didn't take that\n  too literally, because sitting tight for six months is probably not great for\n  your back. In any case, you can finally stand up and stretch:\n  Search Central Live is officially returning to India in 2026,\n  specifically to Bengaluru!"
     },
     {
       "id": "dc61918165d7e5af8a95a171dbcd3b67",
@@ -623,42 +902,6 @@
       "ai_summary": "I have a marketing prediction: “Made entirely by humans” will become a premium signal. As AI tools make it easier than ever to produce more content, the work that exhibits human creativity and originality will become more valuable. I think we’ll start to see people seeking out human-made work, and paying a premium for the things that demonstrate care and…"
     },
     {
-      "id": "d9d6fb961bb4d73117d46d3828780803",
-      "title": "More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150 via @sejournal, @slobodanmanic",
-      "url": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 18:00:44 +0000",
-      "summary": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller. \n The post  More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150  appeared first on  Search Engine Journal .",
-      "ai_summary": "About 30 Black Friday AI shopping numbers line up like a ladder. Every step down, from choosing to buying, the number gets smaller. \n The post  More Than Half Of Shoppers Used AI On Black Friday – But AI Agents Only Placed 1 Order In 6,150  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "f3650472eaa44508991edf9292f3d66c",
-      "title": "Before You Finalize Your 2027 Search Plan, Join Us [Free Event]",
-      "url": "https://www.searchenginejournal.com/what-belongs-in-your-2027-ai-search-plan-free-sej-live-event/599745/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 15:41:51 +0000",
-      "summary": "Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results. \n The post  Before You Finalize Your 2027 Search Plan, Join Us [Free Event]  appeared first on  Search Engine Journal .",
-      "ai_summary": "Join SEJ's Newsroom, December 9, to decide what to keep in your AI search plan, what to fund in 2027, and how to measure results. \n The post  Before You Finalize Your 2027 Search Plan, Join Us [Free Event]  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "5750a4e30104c7078e4cf24da597c30f",
-      "title": "39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/39-of-advertisers-are-losing-search-query-data-45-are-gaining-it-iab-finds/599927/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 15:00:33 +0000",
-      "summary": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. \n The post  39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds  appeared first on  Search Engine Journal .",
-      "ai_summary": "Check how much of your Google Ads spend you can tie to search terms as advertisers report both gains and losses in query data. \n The post  39% Of Advertisers Are Losing Search Query Data – 45% Are Gaining It, IAB Finds  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "20c71a3bd7518c8744d09861d2c68ad0",
-      "title": "The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands",
-      "url": "https://www.searchenginejournal.com/the-week-after-christmas-splits-retailers-2-years-of-data-from-4-brands/596276/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 13:00:26 +0000",
-      "summary": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. \n The post  The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands  appeared first on  Search Engine Journal .",
-      "ai_summary": "Should you cut or keep search spend after Christmas? Store data from four ecommerce brands shows what separates them, and how to set budgets. \n The post  The Week After Christmas Splits Retailers – 2 Years Of Data From 4 Brands  appeared first on  Search Engine Journal ."
-    },
-    {
       "id": "208a3bc0e54fbb799c3e0b3a6ed140d4",
       "title": "Google Search Console now reports AI search clicks",
       "url": "https://www.semrush.com/blog/google-search-console-reports-ai-search-clicks/",
@@ -666,123 +909,6 @@
       "published": "Mon, 07 Dec 2026 12:03:00 +0000",
       "summary": "Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you.",
       "ai_summary": "Search Console‘s generative AI report now breaks out clicks and CTR by page, so you can see what AI Overviews and AI Mode send you."
-    },
-    {
-      "id": "9ce2633a220566f80f891420d89b40de",
-      "title": "Bing Search Hanukkah Dreidel Game",
-      "url": "https://www.seroundtable.com/bing-hanukkah-dreidel-game-42702.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 11:20:00 -0500",
-      "summary": "If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin.  Google has its Menorah for the holiday and you can always ask Google to spin a dreidel but now Bing has it if you just search for Hanukkah.",
-      "ai_summary": "If you search for Hanukkah on Bing, you will get this fun interactive dreidel game that you can spin.  Google has its Menorah for the holiday and you can always ask Google to spin a dreidel but now Bing has it if you just search for Hanukkah."
-    },
-    {
-      "id": "93612313f95846b50c5ea86afa89b832",
-      "title": "GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/ga4-data-for-chatgpt-ads-what-openai-imports-from-your-property/600406/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 11:00:27 +0000",
-      "summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. \n The post  GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property  appeared first on  Search Engine Journal .",
-      "ai_summary": "A ChatGPT Ads beta links GA4 to Ads Manager for attribution comparisons. Connecting shares aggregate reports, purchase revenue included, across traffic sources. \n The post  GA4 Data For ChatGPT Ads: What OpenAI Imports From Your Property  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "7144a02bd80d8d1ca3e42aa9e20e10b7",
-      "title": "Report: $130 Billion Public Company Penalized By Google Search",
-      "url": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 10:52:00 -0500",
-      "summary": "The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action, and has seen its homepage delisted from Google Search and its overall search ranking decline, along with huge traffic losses.",
-      "ai_summary": "The SEO community is buzzing about a $130 billion company named Fortinet that has reportedly been hit by a Google Search penalty, a manual action, and has seen its homepage delisted from Google Search and its overall search ranking decline, along with huge traffic losses."
-    },
-    {
-      "id": "1273b3a2202264e885ce702483b46d63",
-      "title": "Daily Search Forum Recap: December 7, 2026",
-      "url": "https://www.seroundtable.com/recap-12-07-2026-42698.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 10:00:00 -0500",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web.\n\nGoogle Discover is now combating AI slop with alignment with search signals...",
-      "ai_summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web.\n\nGoogle Discover is now combating AI slop with alignment with search signals..."
-    },
-    {
-      "id": "b5f04f00181924a14a7a25c2cc5c6977",
-      "title": "Adding Stats & Quotes Barely Moved AI Citations, Study Finds via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/adding-stats-quotes-barely-moved-ai-citations-study-finds/600401/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 09:30:03 +0000",
-      "summary": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. \n The post  Adding Stats & Quotes Barely Moved AI Citations, Study Finds  appeared first on  Search Engine Journal .",
-      "ai_summary": "Researchers tested common GEO rewrites in a lab version of AI search. Adding statistics or quotes did little for citations, while targeted fixes did more. \n The post  Adding Stats & Quotes Barely Moved AI Citations, Study Finds  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "e2d0931506f4ee89aeb94e5eb992a1e1",
-      "title": "Google Is Gradually Sunsetting Classic Explore In Google Trends via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-trends-retiring-classic-explore/600392/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 08:00:00 +0000",
-      "summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps. \n The post  Google Is Gradually Sunsetting Classic Explore In Google Trends  appeared first on  Search Engine Journal .",
-      "ai_summary": "Google says it's gradually sunsetting classic Explore in Google Trends. The new page adds associated topics alongside quick comparisons and interactive maps. \n The post  Google Is Gradually Sunsetting Classic Explore In Google Trends  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "7da8e20225107bd385fa0fade60ff428",
-      "title": "Google Discover Combats AI Slop & Eligibility Gate",
-      "url": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 07:51:00 -0500",
-      "summary": "At the Google Search Central Live event in Zurich this past Friday, Google spoke about its efforts in preventing AI slop from showing up in Google Discover. What caught my eye was a bit different from the rest of the SEO world, in that the slide showed \"To combat AI slop, Discover aligned to Search signals that precisely target Al slop.\" But last year, when Google spoke about Google Discover, they said it was \"Minimal alignment to Search ranking.\"",
-      "ai_summary": "At the Google Search Central Live event in Zurich this past Friday, Google spoke about its efforts in preventing AI slop from showing up in Google Discover. What caught my eye was a bit different from the rest of the SEO world, in that the slide showed \"To combat AI slop, Discover aligned to Search signals that precisely target Al slop.\" But last year, when Google spoke about Google Discover, they said it was \"Minimal alignment to Search ranking.\""
-    },
-    {
-      "id": "8d2812ddfcd76cbb0cc56243a91df56f",
-      "title": "Google Ads Are Coming To Gemini Suggests Google Job Posting",
-      "url": "https://www.seroundtable.com/google-ads-to-gemini-42692.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 07:41:00 -0500",
-      "summary": "For the past year or two, Google has repeatedly said it has no plans to bring ads to Gemini or the Gemini app. Well, that might change, as a new Google job listing says it is looking to bring advertising to the Gemini app.",
-      "ai_summary": "For the past year or two, Google has repeatedly said it has no plans to bring ads to Gemini or the Gemini app. Well, that might change, as a new Google job listing says it is looking to bring advertising to the Gemini app."
-    },
-    {
-      "id": "0c8f0b39b09434733c6c03ae43152cec",
-      "title": "OpenAI Tests More Visual ChatGPT Ads With Call-To-Action",
-      "url": "https://www.seroundtable.com/visual-chatgpt-ads-42697.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 07:31:00 -0500",
-      "summary": "OpenAI is testing more visual call-to-action ads with not just a single image but multiple images. Earlier, OpenAI announced \"new call-to-action added to single image ads,\" but now it seems these ChatGPT ads have call-to-actions added to multiple-image ads.",
-      "ai_summary": "OpenAI is testing more visual call-to-action ads with not just a single image but multiple images. Earlier, OpenAI announced \"new call-to-action added to single image ads,\" but now it seems these ChatGPT ads have call-to-actions added to multiple-image ads."
-    },
-    {
-      "id": "25cb7db6d89fb97c5b79bb5c3196d8e1",
-      "title": "Google Ads Excluded Products Filter",
-      "url": "https://www.seroundtable.com/google-ads-filter-excluded-products-42687.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 07:21:00 -0500",
-      "summary": "Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products.  This should make it a bit faster to go through your products ads within Google Ads.",
-      "ai_summary": "Google Ads has a new feature for advertisers to quickly filter excluded products by (a) display excluded products or (b) hide excluded products.  This should make it a bit faster to go through your products ads within Google Ads."
-    },
-    {
-      "id": "48830be3a6caea49e2ad395960d7ac00",
-      "title": "Google Updates Crawling Errors, Sitemaps, Multi-Regional/Lingual Sites",
-      "url": "https://www.seroundtable.com/google-updates-seo-docs-42696.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 07:15:00 -0500",
-      "summary": "Google updated four of its search developer help documents this morning including the Troubleshoot Google Search crawling errors, Build and submit a sitemap, Managing multi-regional and multilingual sites, and Manage your sitemaps with a sitemap index file. Here is what changed in these documents.",
-      "ai_summary": "Google updated four of its search developer help documents this morning including the Troubleshoot Google Search crawling errors, Build and submit a sitemap, Managing multi-regional and multilingual sites, and Manage your sitemaps with a sitemap index file. Here is what changed in these documents."
-    },
-    {
-      "id": "bc58369f833b76e77d04b41ff4d9f08e",
-      "title": "Google Added googsrc=ai-uk To UK Google Search AI Features On Dec 1",
-      "url": "https://www.seroundtable.com/googsrc-ai-uk-42686.html",
-      "source": "Search Engine Roundtable",
-      "published": "Mon, 07 Dec 2026 07:11:00 -0500",
-      "summary": "I keep getting messages from SEOs and site owners saying they are seeing googsrc=ai-uk in their logs and in the URL parameters of referrals from Google Search.  I covered this in my big December 1 story, but I guess it was missed. When searchers in the United Kingdom click a link in AI Mode or AI Overviews, Google is now appending googsrc=ai-uk due to the CMA ruling.",
-      "ai_summary": "I keep getting messages from SEOs and site owners saying they are seeing googsrc=ai-uk in their logs and in the URL parameters of referrals from Google Search.  I covered this in my big December 1 story, but I guess it was missed. When searchers in the United Kingdom click a link in AI Mode or AI Overviews, Google is now appending googsrc=ai-uk due to the CMA ruling."
-    },
-    {
-      "id": "7f906215bef1eb7f101d5a3f2cf12490",
-      "title": "Google AI CTR Beat Regular CTR By Page Type, Except On Homepages via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-ai-ctr-vs-regular-ctr-by-page-type/600413/",
-      "source": "Search Engine Journal",
-      "published": "Mon, 07 Dec 2026 06:30:48 +0000",
-      "summary": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages. \n The post  Google AI CTR Beat Regular CTR By Page Type, Except On Homepages  appeared first on  Search Engine Journal .",
-      "ai_summary": "AI CTR trailed regular results site-wide but beat them on the same pages for every page type but homepages. \n The post  Google AI CTR Beat Regular CTR By Page Type, Except On Homepages  appeared first on  Search Engine Journal ."
     },
     {
       "id": "a44ae157c3f2c76a24e8588a4d2713fc",
@@ -857,15 +983,6 @@
       "ai_summary": "Compare 16 competitor analysis tools for SEO, AI visibility, social media, and more, with starting prices and free options."
     },
     {
-      "id": "0697f2c81b2e639c760b93daa3bc795d",
-      "title": "The future of Search & AI: What I learned from Google’s latest earnings call",
-      "url": "https://www.mariehaynes.com/the-future-of-search-ai-what-i-learned-from-googles-latest-earnings-call/",
-      "source": "Marie Haynes",
-      "published": "Fri, 24 Jul 2026 17:55:38 +0000",
-      "summary": "Google shared some interesting information about the future of Search and AI in their most recent earnings call. While many are focusing on the first negative cash flow since their IPO 20 years ago, I think Google is well on track for massive improvements. Google’s revenue is up 24% year-over-year. The reason they are cash […] \n The post  The future of Search & AI: What I learned from Google’s latest earnings call  appeared first on  Marie Haynes .",
-      "ai_summary": "Google shared some interesting information about the future of Search and AI in their most recent earnings call. While many are focusing on the first negative cash flow since their IPO 20 years ago, I think Google is well on track for massive improvements. Google’s revenue is up 24% year-over-year. The reason they are cash […] \n The post  The future of Search & AI: What I learned from Google’s latest earnings call  appeared first on  Marie Haynes ."
-    },
-    {
       "id": "62f07dbe2e2c1526da14a2e7815587d5",
       "title": "I Ran a Blind Taste Test of Gemini 4 Neon vs. Hydrogen vs. 3.8 Flash on Real SEO Questions (Here Is What Won and What It Costs)",
       "url": "https://www.mariehaynes.com/gemini-4-neon-vs-hydrogen-vs-3-8-flash-blind-seo-test/",
@@ -900,123 +1017,6 @@
       "published": "Fri, 10 Sep 2021 00:00:00 -0700",
       "summary": "In SEO, there are three main “bosses” with different needs: your business, your searchers, and your search engines. How do you answer to all of them?",
       "ai_summary": "In SEO, there are three main “bosses” with different needs: your business, your searchers, and your search engines. How do you answer to all of them?"
-    },
-    {
-      "id": "f7c3ab88b6b7eea9232f31625ecca4fa",
-      "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
-      "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 20:00:06 +0000",
-      "summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. \n The post  Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore  appeared first on  Search Engine Journal .",
-      "ai_summary": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage. \n The post  Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "45e1b61db9bae82d53d5d9d5ad015a40",
-      "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
-      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 18:00:00 +0000",
-      "summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. \n The post  Google’s Generative AI Click Reports In GSC: What You Can Do With This Information  appeared first on  Search Engine Journal .",
-      "ai_summary": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out. \n The post  Google’s Generative AI Click Reports In GSC: What You Can Do With This Information  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "14283e6e1616614ce3d8a359c05f29db",
-      "title": "Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 17:08:08 +0000",
-      "summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. \n The post  Google Explains Where Structured Data Fits In AI Mode  appeared first on  Search Engine Journal .",
-      "ai_summary": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first. \n The post  Google Explains Where Structured Data Fits In AI Mode  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "b4865be845e3ee25ea7945d3f834421b",
-      "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 15:20:38 +0000",
-      "summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. \n The post  Google Brings Search’s AI Slop Signals To Discover  appeared first on  Search Engine Journal .",
-      "ai_summary": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content. \n The post  Google Brings Search’s AI Slop Signals To Discover  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "03b625f9062865d9549c9c1a8fc2fb1f",
-      "title": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
-      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 15:00:45 +0000",
-      "summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. \n The post  Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step  appeared first on  Search Engine Journal .",
-      "ai_summary": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say. \n The post  Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "ea6c43f273a0efa065bf310c5c337621",
-      "title": "Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64% via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/ai-answers-named-stores-far-more-often-on-black-friday-questions/600149/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
-      "summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. \n The post  Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64%  appeared first on  Search Engine Journal .",
-      "ai_summary": "Adding \"Black Friday\" to shopping questions led AI answers to name stores more often in LLMtel's tests, and brand changes were most consistent in software. \n The post  Adding ‘Black Friday’ To Prompts Lifted Store Mentions From 9% To 64%  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "a2eea182ac7ab76307538a7a702b0fdf",
-      "title": "New Google AI Mode Navigational Site Feature",
-      "url": "https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html",
-      "source": "Search Engine Roundtable",
-      "published": "Fri, 04 Dec 2026 10:15:00 -0500",
-      "summary": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI response below the card.",
-      "ai_summary": "Google Search rolled out a new AI Mode navigational site feature that shows a website navigation card that looks like the first search result listing in web search, with site links. In some cases, this only shows the navigational site card and in other cases, it shows an AI response below the card."
-    },
-    {
-      "id": "cca467aa2078a051fd9f682aa30d7ff1",
-      "title": "Daily Search Forum Recap: December 4, 2026",
-      "url": "https://www.seroundtable.com/recap-12-04-2026-42684.html",
-      "source": "Search Engine Roundtable",
-      "published": "Fri, 04 Dec 2026 10:00:00 -0500",
-      "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web.\n\nGoogle Search Central Live was today in Zurich...",
-      "ai_summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web.\n\nGoogle Search Central Live was today in Zurich..."
-    },
-    {
-      "id": "ae1f1648a9b65a4b8e2474662fe05ad5",
-      "title": "Google Updates Favorites Button Docs With More Customizations & Info",
-      "url": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html",
-      "source": "Search Engine Roundtable",
-      "published": "Fri, 04 Dec 2026 08:17:00 -0500",
-      "summary": "Google just posted an update to the new Favorites documentation, offering more customization and updated JavaScript code (though you can still use the old code if you want). A reminder: Google combined Preferred Sources and the Follow feature into a single Google Favorites feature.",
-      "ai_summary": "Google just posted an update to the new Favorites documentation, offering more customization and updated JavaScript code (though you can still use the old code if you want). A reminder: Google combined Preferred Sources and the Follow feature into a single Google Favorites feature."
-    },
-    {
-      "id": "2184e29d48888b29cd85969ce42501d3",
-      "title": "Search News Buzz Video Recap: Google AI Click Data Is Here, Google To Transform Into Personal Knowledge Agent, 23 Years Of Service & More",
-      "url": "https://www.seroundtable.com/video-12-04-2026-42677.html",
-      "source": "Search Engine Roundtable",
-      "published": "Fri, 04 Dec 2026 08:01:00 -0500",
-      "summary": "This week we covered how we actually got AI Search click data from Google Search Console, including query grouping and impression share, and the click-through rate isn't necessarily bad.  Google Search Console also added cross-property dashboards...",
-      "ai_summary": "This week we covered how we actually got AI Search click data from Google Search Console, including query grouping and impression share, and the click-through rate isn't necessarily bad.  Google Search Console also added cross-property dashboards..."
-    },
-    {
-      "id": "28bed239cd5780f995f9575829c45a26",
-      "title": "Google Ads Exact & Phrase Match Are Eligible For AI Overviews & AI Mode",
-      "url": "https://www.seroundtable.com/google-ads-exact-phrase-match-ai-42680.html",
-      "source": "Search Engine Roundtable",
-      "published": "Fri, 04 Dec 2026 07:51:00 -0500",
-      "summary": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.\"",
-      "ai_summary": "When Google expanded ads within AI Mode to more countries on October 28, 2026, Google also updated its help document on ads in AI-powered experiences in Google Search to say \"Exact and phrase match keywords on Search are eligible when a user's query expresses direct commercial intent.\""
-    },
-    {
-      "id": "c496d268f18c3af5c7d084767692f218",
-      "title": "Google’s UK AI Click Tag Travels With Shared Links via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 02:57:41 +0000",
-      "summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. \n The post  Google’s UK AI Click Tag Travels With Shared Links  appeared first on  Search Engine Journal .",
-      "ai_summary": "A URL parameter marks UK clicks from AI Overviews and AI Mode, but shared links carry it too, so analytics segments need a referrer check. \n The post  Google’s UK AI Click Tag Travels With Shared Links  appeared first on  Search Engine Journal ."
-    },
-    {
-      "id": "1ba336d019b8dac6a7b66686b9dbc050",
-      "title": "Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients via @sejournal, @MattGSouthern",
-      "url": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
-      "source": "Search Engine Journal",
-      "published": "Fri, 04 Dec 2026 02:24:36 +0000",
-      "summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. \n The post  Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients  appeared first on  Search Engine Journal .",
-      "ai_summary": "Across one agency's client sites, blog posts lost rankings in the core update's first two weeks while product and category pages gained clicks. \n The post  Google’s Core Update: Blog Rankings Slipped At One Agency’s Clients  appeared first on  Search Engine Journal ."
     },
     {
       "id": "ec6618e0c5ba82b1b28712ebd8d87ac9",
